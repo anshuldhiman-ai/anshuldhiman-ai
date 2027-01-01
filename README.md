@@ -1,73 +1,18 @@
 <div align="center">
-
-<img src="./assets/fonts/name.svg" width="300" alt="ANSHUL DHIMAN">
-
-<br>
-
-<strong>Artificial Intelligence &amp; Machine Learning</strong>
-
-Machine Learning · Deep Learning · Computer Vision · LLMs
-
-<br>
-
-<img src="https://img.shields.io/badge/●_AVAILABLE_FOR-INTERNSHIPS-111827?style=flat-square&labelColor=0B0F14&color=1D4ED8">
-
-<br>
-
-<div style="display:flex; justify-content:center; align-items:center; gap:8px; margin-top:12px;">
-<a href="https://github.com/anshuldhiman-ai">
-<img src="./assets/social/eye.svg" width="20" alt="Views">
-</a>
-<a href="https://github.com/anshuldhiman-ai">
-<img src="https://komarev.com/ghpvc/?username=anshuldhiman-ai&label=&color=1D4ED8&style=flat-square" alt="Profile views">
-</a>
-</div>
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center" width="170" height="60">
-<a href="https://www.linkedin.com/in/anshul-dhiman-ai/">
-<img src="./assets/social/linkedin.svg" height="48" alt="LinkedIn">
-</a>
-</td>
-
-<td align="center" width="170" height="60">
-<a href="https://leetcode.com/u/anshul_ai/">
-<img src="./assets/platforms/Leetcode.png" height="48" alt="LeetCode">
-</a>
-</td>
-
-<td align="center" width="170" height="60">
-<a href="https://www.hackerrank.com/profile/anshuldhiman_ai">
-<img src="./assets/platforms/hackerrank.png" height="48" alt="HackerRank">
-</a>
-</td>
-
-</tr>
-<tr>
-<td align="center">
-<a href="https://www.linkedin.com/in/anshul-dhiman-ai/">
-<b>anshul-dhiman-ai</b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://leetcode.com/u/anshul_ai/">
-<b>anshul_ai</b>
-</a>
-</td>
-
-<td align="center">
-<a href="https://www.hackerrank.com/profile/anshuldhiman_ai">
-<b>anshuldhiman_ai</b>
-</a>
-</td>
-
-</tr>
-</table>
-
+  <img src="./assets/cards/hero.svg" width="100%" alt="Anshul Dhiman — AI/ML engineer and student focused on machine learning, deep learning, computer vision, and LLMs." />
+  <br>
+  <img src="https://img.shields.io/badge/AVAILABLE_FOR-INTERNSHIPS-111827?style=flat-square&labelColor=0B0F14&color=2563EB" alt="Available for internships">
+  &nbsp;
+  <a href="https://github.com/anshuldhiman-ai"><img src="https://komarev.com/ghpvc/?username=anshuldhiman-ai&label=PROFILE+VIEWS&color=2563EB&style=flat-square" alt="Profile views"></a>
+  <br><br>
+  <a href="https://www.linkedin.com/in/anshul-dhiman-ai/"><img src="./assets/social/linkedin.svg" height="22" alt="LinkedIn"></a>
+  &nbsp;&nbsp; <a href="https://www.linkedin.com/in/anshul-dhiman-ai/">anshul-dhiman-ai</a>
+  &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/anshul_ai/"><img src="./assets/platforms/Leetcode.png" height="20" alt="LeetCode"></a>
+  &nbsp;&nbsp; <a href="https://leetcode.com/u/anshul_ai/">anshul_ai</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/profile/anshuldhiman_ai"><img src="./assets/platforms/hackerrank.png" height="20" alt="HackerRank"></a>
+  &nbsp;&nbsp; <a href="https://www.hackerrank.com/profile/anshuldhiman_ai">anshuldhiman_ai</a>
 </div>
 
 ---
@@ -76,31 +21,29 @@ Machine Learning · Deep Learning · Computer Vision · LLMs
 
 <table>
 <tr>
-<td width="68%" valign="top">
+<td width="66%" valign="top">
 
-<h3>AI/ML Engineer</h3>
+### AI/ML Engineer
 
-<p>I'm <strong>Anshul Dhiman</strong>, a <strong>B.Tech CSE (AI/ML) student</strong> exploring <strong>machine learning, deep learning, and AI systems</strong>.</p>
+I'm **Anshul Dhiman**, a **B.Tech CSE (AI/ML) student** exploring **machine learning, deep learning, and AI systems**.
 
-<p>I build practical AI solutions while continuously developing my <strong>DSA and problem-solving skills</strong>.</p>
+I build practical AI solutions while continuously developing my **DSA and problem-solving skills**.
 
-<br>
-
-<p>B.Tech CSE — AI/ML  
-2nd Year · 3rd Semester</p>
+**B.Tech CSE — AI/ML**<br>
+2nd Year · 3rd Semester
 
 </td>
-<td width="32%" align="center" valign="middle">
+<td width="34%" valign="middle" align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="54" alt="Python">
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="54" alt="PyTorch">
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="54" alt="TensorFlow">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="46" alt="Python">
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="46" alt="PyTorch">
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="46" alt="TensorFlow">
 
 <br><br>
 
-<p><sub><b>MACHINE LEARNING · DEEP LEARNING · AI SYSTEMS</b></sub></p>
+<sub><b>MACHINE LEARNING · DEEP LEARNING · AI SYSTEMS</b></sub>
 
 </td>
 </tr>
@@ -112,38 +55,47 @@ Machine Learning · Deep Learning · Computer Vision · LLMs
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 <h3>LANGUAGES</h3>
-<table>
-<tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48"><br><sub>Python</sub></td>
-<td align="center"><img src="./assets/platforms/c.svg" height="48"><br><sub>C</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="48"><br><sub>C++</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48"><br><sub>JavaScript</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48"><br><sub>SQL</sub></td>
-</tr>
-</table>
-
+<table><tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" alt="Python"><br><sub>Python</sub></td>
+<td align="center"><img src="./assets/platforms/c.svg" height="36" alt="C"><br><sub>C</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="36" alt="C++"><br><sub>C++</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" alt="JavaScript"><br><sub>JavaScript</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" alt="SQL"><br><sub>SQL</sub></td>
+</tr></table>
+</td>
+<td width="50%" align="center" valign="top">
 <h3>AI / ML &amp; DATA SCIENCE</h3>
-<table>
-<tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48"><br><sub>NumPy</sub></td>
-<td align="center"><img src="./assets/ai-tools/pandas.ico" width="48"><br><sub>Pandas</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48"><br><sub>Scikit-learn</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48"><br><sub>TensorFlow</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48"><br><sub>PyTorch</sub></td>
+<table><tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="36" alt="NumPy"><br><sub>NumPy</sub></td>
+<td align="center"><img src="./assets/ai-tools/pandas.ico" width="36" alt="Pandas"><br><sub>Pandas</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" alt="Scikit-learn"><br><sub>Scikit-learn</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="36" alt="TensorFlow"><br><sub>TensorFlow</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="36" alt="PyTorch"><br><sub>PyTorch</sub></td>
+</tr></table>
+</td>
 </tr>
-</table>
-
-<h3>DEVELOPMENT &amp; DATABASES</h3>
-<table>
 <tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48"><br><sub>MongoDB</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="48"><br><sub>FastAPI</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48"><br><sub>React</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48"><br><sub>Git</sub></td>
-<td align="center"><img src="./assets/social/github.svg" width="48"><br><sub>GitHub</sub></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48"><br><sub>VS Code</sub></td>
-<td align="center"><img src="./assets/ai-tools/juypter.png" width="48" height="48"><br><sub>Jupyter</sub></td>
+<td width="50%" align="center" valign="top">
+<h3>BACKEND &amp; WEB</h3>
+<table><tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="36" alt="MongoDB"><br><sub>MongoDB</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI"><br><sub>FastAPI</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" alt="React"><br><sub>React</sub></td>
+</tr></table>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>DEVELOPER TOOLS</h3>
+<table><tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" alt="Git"><br><sub>Git</sub></td>
+<td align="center"><img src="./assets/social/github.svg" width="36" alt="GitHub"><br><sub>GitHub</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="36" alt="VS Code"><br><sub>VS Code</sub></td>
+<td align="center"><img src="./assets/ai-tools/juypter.png" width="36" height="36" alt="Jupyter"><br><sub>Jupyter</sub></td>
+</tr></table>
+</td>
 </tr>
 </table>
 
@@ -151,145 +103,54 @@ Machine Learning · Deep Learning · Computer Vision · LLMs
 
 ---
 
-<img src="./assets/fonts/heading-03-ai.svg" height="32" alt="03 — AI TOOLS &amp; PLATFORMS">
+<img src="./assets/fonts/heading-03-ai.svg" height="32" alt="03 — AI TOOLS & PLATFORMS">
 
 <div align="center">
-
 <table>
 <tr>
-<td align="center" width="140" height="120"><img src="./assets/ai-tools/claude.webp" width="72" height="72" alt="Claude Code"><br><b>Claude Code</b></td>
-<td align="center" width="140" height="120"><img src="./assets/ai-tools/antigravity.webp" width="52" height="52" alt="Antigravity"><br><b>Antigravity</b></td>
-<td align="center" width="140" height="120"><img src="./assets/ai-tools/chatgpt-logo.webp" width="52" height="52" alt="Codex"><br><b>Codex</b></td>
-<td align="center" width="140" height="120"><img src="./assets/ai-tools/devin.svg" width="52" height="52" alt="Devin"><br><b>Devin</b></td>
-<td align="center" width="140" height="120"><img src="./assets/ai-tools/cursor.svg" width="52" height="52" alt="Cursor"><br><b>Cursor</b></td>
+<td align="center" width="140"><img src="./assets/ai-tools/claude.webp" width="48" height="48" alt="Claude Code"><br><b>Claude Code</b></td>
+<td align="center" width="140"><img src="./assets/ai-tools/antigravity.webp" width="48" height="48" alt="Antigravity"><br><b>Antigravity</b></td>
+<td align="center" width="140"><img src="./assets/ai-tools/chatgpt-logo.webp" width="48" height="48" alt="Codex"><br><b>Codex</b></td>
+<td align="center" width="140"><img src="./assets/ai-tools/devin.svg" width="48" height="48" alt="Devin"><br><b>Devin</b></td>
+<td align="center" width="140"><img src="./assets/ai-tools/cursor.svg" width="48" height="48" alt="Cursor"><br><b>Cursor</b></td>
 </tr>
 </table>
-
 </div>
 
 ---
 
-<img src="./assets/fonts/heading-04-work.svg" height="32" alt="04 — FEATURED WORK">
+<img src="./assets/fonts/heading-04-github.svg" height="32" alt="04 — GITHUB SIGNAL">
 
-<table cellspacing="30">
+<div align="center">
+<table>
 <tr>
-
-<td width="50%" valign="top">
-
-<h3>01 · BATUA</h3>
-
-<p><strong>Personal Finance Manager for INR</strong></p>
-
-<p>Local-first expense tracking with NLP, analytics, and budgeting.</p>
-
-<br>
-
-<div style="display: flex; justify-content: center; align-items: center; gap: 16px; margin: 20px 0;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" alt="Python">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="32" alt="FastAPI">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" alt="React">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="32" alt="MongoDB">
-</div>
-
-<p>Python · FastAPI · React · MongoDB</p>
-
-<br>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>02 · CURRENCY COUNTER</h3>
-
-<p><strong>Real-time Currency Exchange Tool</strong></p>
-
-<p>Multi-currency converter with live rates and history tracking.</p>
-
-<br>
-
-<div style="display: flex; justify-content: center; align-items: center; gap: 16px; margin: 20px 0;">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" alt="JavaScript">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" alt="HTML">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" alt="CSS">
-</div>
-
-<p>JavaScript · HTML · CSS</p>
-
-<br>
-
-</td>
-
-</tr>
-<tr>
-
-<td>
-
-<a href="https://github.com/anshuldhiman-ai/Batua">
-<b>VIEW REPOSITORY →</b>
-</a>
-
-</td>
-
-<td>
-
-<a href="https://github.com/anshuldhiman-ai/Currency-Counter">
-<b>VIEW REPOSITORY →</b>
-</a>
-
-</td>
-
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=anshuldhiman-ai&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=F8FAFC&icon_color=60A5FA&text_color=FFFFFF&ring_color=60A5FA&hide_title=false&include_all_commits=true&show_owner=true&rank_icon=github" alt="GitHub Stats"></td>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshuldhiman-ai&layout=compact&hide_border=true&bg_color=0B0F14&title_color=F8FAFC&text_color=FFFFFF&langs_count=8&hide_progress=false" alt="Top Languages"></td>
 </tr>
 </table>
-
----
-
-<img src="./assets/fonts/heading-05-github.svg" height="32" alt="05 — GITHUB SIGNAL">
-
-<div align="center" style="background:#0B0F14; border-radius:14px; padding:16px;">
-
-<img src="https://github-readme-stats.vercel.app/api?username=anshuldhiman-ai&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=F8FAFC&icon_color=60A5FA&text_color=FFFFFF&ring_color=60A5FA&hide_title=false&include_all_commits=true&show_owner=true&rank_icon=github" alt="GitHub Stats">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshuldhiman-ai&layout=compact&hide_border=true&bg_color=0B0F14&title_color=F8FAFC&text_color=FFFFFF&langs_count=8&hide_progress=false" alt="Top Languages">
-
-<br>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=anshuldhiman-ai&hide_border=true&background=0B0F14&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=FFFFFF&dates=CCCCCC&theme=dark" alt="GitHub Streak Stats">
-
 </div>
 
 ---
 
-<img src="./assets/fonts/heading-06-leetcode.svg" height="32" alt="06 — LEETCODE PROGRESS">
+<img src="./assets/fonts/heading-05-leetcode.svg" height="32" alt="05 — LEETCODE PROGRESS">
 
 <div align="center">
-
-<a href="https://leetcode.com/u/anshul_ai/">
-<img src="https://leetcode-stats-six.vercel.app/anshul_ai?theme=dark" width="340" alt="LeetCode Stats">
-</a>
-
+<a href="https://leetcode.com/u/anshul_ai/"><img src="https://leetcode-stats-six.vercel.app/anshul_ai?theme=dark" width="340" alt="LeetCode Stats"></a>
 <br>
-
-<a href="https://leetcode.com/u/anshul_ai/">
-<img src="https://leetcode-stats-six.vercel.app/anshul_ai/graph?theme=dark&width=500" width="500" alt="LeetCode Submission Heatmap">
-</a>
-
+<a href="https://leetcode.com/u/anshul_ai/"><img src="https://leetcode-stats-six.vercel.app/anshul_ai/graph?theme=dark&width=500" width="500" alt="LeetCode Submission Heatmap"></a>
 </div>
 
 ---
 
-<img src="./assets/fonts/heading-07-3d.svg" height="32" alt="07 — 3D CONTRIBUTION GRAPH">
+<img src="./assets/fonts/heading-06-3d.svg" height="32" alt="06 — 3D CONTRIBUTION GRAPH">
 
 <div align="center">
-
-<a href="https://github.com/anshuldhiman-ai">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph">
-</a>
+<a href="https://github.com/anshuldhiman-ai"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"></a>
 </div>
 
 ---
 
 <div align="center">
-
-<h3>BUILDING · LEARNING · SOLVING</h3>
-
+<sub><b>BUILDING · LEARNING · SOLVING</b></sub>
 </div>
