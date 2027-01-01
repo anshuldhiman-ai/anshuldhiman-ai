@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title description">
+  <title id="title">Anshul Dhiman</title>
+  <desc id="description">Anshul Dhiman, an AI/ML engineer and student focused on machine learning, deep learning, computer vision, and LLMs.</desc>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&amp;family=Geist:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap');
+    .serif { font-family: 'Instrument Serif', Georgia, serif; }
+    .sans { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .mono { font-family: 'Geist Mono', 'SFMono-Regular', Consolas, monospace; }
+    .underline { stroke-dasharray: 120; stroke-dashoffset: 120; animation: draw 1.8s ease-out .25s forwards; }
+    .dot { animation: breathe 3s ease-in-out infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes breathe { 50% { opacity: .48; } }
+    @media (prefers-reduced-motion: reduce) { .underline, .dot { animation: none; stroke-dashoffset: 0; opacity: 1; } }
+  </style>
+  <rect width="960" height="240" fill="#0B0F14"/>
+  <text x="50" y="52" class="mono" font-size="12" letter-spacing="2" fill="#9AA5B1">AI / ML ENGINEER · STUDENT</text>
+  <text x="45" y="137" class="serif" font-size="72" fill="#F8FAFC">Anshul Dhiman</text>
+  <path d="M51 157h118" class="underline" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <text x="51" y="192" class="sans" font-size="16" fill="#C5CDD6">Machine learning, deep learning, computer vision, and LLMs.</text>
+  <text x="51" y="222" class="mono" font-size="11" letter-spacing=".7" fill="#8B96A3">B.TECH CSE (AI/ML)  ·  2ND YEAR  ·  3RD SEMESTER</text>
+  <circle cx="912" cy="50" r="3" fill="#60A5FA" class="dot"/>
+</svg>

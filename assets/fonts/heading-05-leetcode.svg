@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 50">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap');
+    .text {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 34px;
+      fill: #E8F0FB;
+    }
+  </style>
+  <text x="5" y="38" class="text">05 — LEETCODE PROGRESS</text>
+</svg>
